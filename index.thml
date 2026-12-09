@@ -1,1 +1,19 @@
-ทำไงวะ
+<HTML>
+<HEAD>
+<TITLE>Chumphon</TITLE>
+<meta http-equiv="content-Type"
+content="text/html; charset=UTF-8"/>
+</HEAD>
+<frameset rows="30%, 70%">
+<frame name="top"
+src="Chumphon.เฟรมบน.html"
+noresize="noresize">
+<frameset cols="20%, 80%">
+<frame name="left"
+src="Chumphon. เฟรมซ้าย.html"
+noresize="noresize">
+<frame name="right"
+src="Chumphon.หน้าแรก.html">
+</frameset>
+</frameset>
+</HTML>
