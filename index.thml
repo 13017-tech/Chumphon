@@ -6,14 +6,14 @@ content="text/html; charset=UTF-8"/>
 </HEAD>
 <frameset rows="30%, 70%">
 <frame name="top.html"
-src="Chumphon.เฟรมบน.html"
+src="top.html"
 noresize="noresize">
 <frameset cols="20%, 80%">
 <frame name="left.html"
-src="Chumphon. เฟรมซ้าย.html"
+src="left.html"
 noresize="noresize">
 <frame name="right.html"
-src="Chumphon.หน้าแรก.html">
+src="right.html">
 </frameset>
 </frameset>
 </HTML>
